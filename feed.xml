@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:01:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>Striving blind and raw</title>
+  <link>https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation</link>
+  <guid isPermaLink="false">urn:id:9215</guid>
+  <dc:creator>David Bather Woods</dc:creator>
+  <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Two people on a riverbank hugging on a tree stump, another person sits alone nearby with his head in his hands, with bridges in the background." /&gt;&lt;/p&gt;&lt;p&gt;At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by David Bather Woods&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>The energy of thought</title>
   <link>https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something</link>
   <guid isPermaLink="false">urn:id:9259</guid>
@@ -83,12 +90,5 @@
   <dc:creator>Andrew T Brenner</dc:creator>
   <pubDate>Thu, 12 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/72b5e07e-102f-40ec-b0e7-0f8234e7ae07/essay-v1-dp279306.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Sepia-toned photo of icebergs in calm water, creating a serene and foggy atmosphere with reflections on the surface." /&gt;&lt;/p&gt;&lt;p&gt;Here’s a new answer to the old question ‘why is there something rather than nothing?’ (It’s neither simple nor easy)&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Andrew T Brenner&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>The wholehearted life</title>
-  <link>https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life</link>
-  <guid isPermaLink="false">urn:id:9230</guid>
-  <dc:creator>Ben Daitz</dc:creator>
-  <pubDate>Tue, 10 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/1f0bf1c6-e0ad-490d-b4c1-685617a95d62/essay-from-kodo-dsc02003.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A smiling elderly woman in traditional attire holding a brush, standing against a red textured background." /&gt;&lt;/p&gt;&lt;p&gt;Roshi Joan Halifax is an original, generous, gritty and profound Buddhist teacher. How does she look back on her life?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Ben Daitz&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
 </item></channel>
 </rss>
