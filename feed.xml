@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:00:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>The whole of capitalism</title>
+  <link>https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role</link>
+  <guid isPermaLink="false">urn:id:9231</guid>
+  <dc:creator>Sven Beckert</dc:creator>
+  <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Medieval painting of a group of people on camels with lush foliage around, expressing vibrant colours and intricate patterns." /&gt;&lt;/p&gt;&lt;p&gt;The economic order that made the modern world is as much Asian as European. Only its full history can explain the present&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Sven Beckert&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>Permission to belong</title>
   <link>https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative</link>
   <guid isPermaLink="false">urn:id:9267</guid>
@@ -90,5 +97,6 @@
   <dc:creator>Tom Wooldridge</dc:creator>
   <pubDate>Thu, 19 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A child in a dark room looking at a smartphone, face partially visible due to dim lighting." /&gt;&lt;/p&gt;&lt;p&gt;Parents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Tom Wooldridge&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-would-parenting-by-ai-look-like"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item></channel>
+</item>
+  </channel>
 </rss>
