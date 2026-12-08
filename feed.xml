@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:01:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>Permission to belong</title>
+  <link>https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative</link>
+  <guid isPermaLink="false">urn:id:9267</guid>
+  <dc:creator>Ambihai Akilan</dc:creator>
+  <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A group of children and adults wading through rough sea waves, near a wooden boat with a flag under a cloudy sky." /&gt;&lt;/p&gt;&lt;p&gt;From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Ambihai Akilan&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>When I vanished</title>
   <link>https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind</link>
   <guid isPermaLink="false">urn:id:9258</guid>
@@ -83,12 +90,5 @@
   <dc:creator>Tom Wooldridge</dc:creator>
   <pubDate>Thu, 19 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A child in a dark room looking at a smartphone, face partially visible due to dim lighting." /&gt;&lt;/p&gt;&lt;p&gt;Parents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Tom Wooldridge&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-would-parenting-by-ai-look-like"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>Catwalks and crackdowns</title>
-  <link>https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran</link>
-  <guid isPermaLink="false">urn:id:9191</guid>
-  <dc:creator>Parisa Khoshnami</dc:creator>
-  <pubDate>Tue, 17 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/aadc8bad-88e2-4670-bc0a-b6a8c5190408/essay-gettyimages-2294390691.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Two young women with red hair, one on a phone, in front of a wall covered with various drawings and a sign in Persian." /&gt;&lt;/p&gt;&lt;p&gt;Women in Tehran are changing society by dressing as they choose, in numbers too large to stop. This is the ‘art of presence’&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Parisa Khoshnami&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
 </item></channel>
 </rss>
