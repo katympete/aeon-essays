@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:01:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -90,13 +90,5 @@
   <dc:creator>Jordan Lee Borgman</dc:creator>
   <pubDate>Fri, 20 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/0cd99f4c-ddf6-43aa-b167-ea096fe4a0e7/essay-selkie-final-illustration.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Abstract painting of a figure swimming underwater with fish and light beams illuminating the scene." /&gt;&lt;/p&gt;&lt;p&gt;Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Jordan Lee Borgman&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>At least it remembers</title>
-  <link>https://aeon.co/essays/what-would-parenting-by-ai-look-like</link>
-  <guid isPermaLink="false">urn:id:9227</guid>
-  <dc:creator>Tom Wooldridge</dc:creator>
-  <pubDate>Thu, 19 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A child in a dark room looking at a smartphone, face partially visible due to dim lighting." /&gt;&lt;/p&gt;&lt;p&gt;Parents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Tom Wooldridge&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-would-parenting-by-ai-look-like"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-  </channel>
+</item></channel>
 </rss>
