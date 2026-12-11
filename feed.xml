@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:01:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>Our vital systems</title>
+  <link>https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have</link>
+  <guid isPermaLink="false">urn:id:9271</guid>
+  <dc:creator>Nathalie Pettorelli</dc:creator>
+  <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Photo of hikers in colourful jackets navigating twisted trees on a lush hillside under a grey sky and looming mountain." /&gt;&lt;/p&gt;&lt;p&gt;The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Nathalie Pettorelli&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>The whole of capitalism</title>
   <link>https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role</link>
   <guid isPermaLink="false">urn:id:9231</guid>
@@ -83,12 +90,6 @@
   <dc:creator>Dagomar Degroot</dc:creator>
   <pubDate>Mon, 23 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Sepia-toned photo of a cityscape with a massive dust storm approaching from the horizon under a cloudy sky." /&gt;&lt;/p&gt;&lt;p&gt;El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Dagomar Degroot&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>My grandmother was a seal</title>
-  <link>https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family</link>
-  <guid isPermaLink="false">urn:id:9214</guid>
-  <dc:creator>Jordan Lee Borgman</dc:creator>
-  <pubDate>Fri, 20 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/0cd99f4c-ddf6-43aa-b167-ea096fe4a0e7/essay-selkie-final-illustration.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Abstract painting of a figure swimming underwater with fish and light beams illuminating the scene." /&gt;&lt;/p&gt;&lt;p&gt;Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Jordan Lee Borgman&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item></channel>
+</item>
+  </channel>
 </rss>
