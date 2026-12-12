@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:00:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>The vindication of Ernst Mach?</title>
+  <link>https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us</link>
+  <guid isPermaLink="false">urn:id:9281</guid>
+  <dc:creator>Katharine Mullen</dc:creator>
+  <pubDate>Fri, 11 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Silhouetted figures in front of a sunlit water fountain spray outdoors. Photo features leafy branches in the foreground." /&gt;&lt;/p&gt;&lt;p&gt;Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Katharine Mullen&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>Our vital systems</title>
   <link>https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have</link>
   <guid isPermaLink="false">urn:id:9271</guid>
@@ -83,13 +90,5 @@
   <dc:creator>Alexander Pereira</dc:creator>
   <pubDate>Tue, 24 Nov 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/52cd7554-7970-47c1-b2e1-b1f2609d4c56/essay-2011-04-26t120000z_177609120_gm1e74q1iax01_rtrmadp_3_china.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A person sitting on stairs, hand on face looking down, beside a blue sign about security checks in English and Chinese." /&gt;&lt;/p&gt;&lt;p&gt;Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Alexander Pereira&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>A colossal oscillation</title>
-  <link>https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino</link>
-  <guid isPermaLink="false">urn:id:9233</guid>
-  <dc:creator>Dagomar Degroot</dc:creator>
-  <pubDate>Mon, 23 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Sepia-toned photo of a cityscape with a massive dust storm approaching from the horizon under a cloudy sky." /&gt;&lt;/p&gt;&lt;p&gt;El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Dagomar Degroot&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-  </channel>
+</item></channel>
 </rss>
