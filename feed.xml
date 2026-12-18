@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:00:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>Doulas at the threshold</title>
+  <link>https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness</link>
+  <guid isPermaLink="false">urn:id:9290</guid>
+  <dc:creator>Sunni Hart</dc:creator>
+  <pubDate>Fri, 18 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A person in a birthing pool supported by others, showing a close-up of their back and hands in the water." /&gt;&lt;/p&gt;&lt;p&gt;The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Sunni Hart&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>The afterlife of certainty</title>
   <link>https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide</link>
   <guid isPermaLink="false">urn:id:9262</guid>
@@ -83,13 +90,5 @@
   <dc:creator>Samuel Arbesman</dc:creator>
   <pubDate>Tue, 01 Dec 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Screenshot of HTML and CSS code displayed in a text editor, showing social media icons and styling rules." /&gt;&lt;/p&gt;&lt;p&gt;AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Samuel Arbesman&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>Striving blind and raw</title>
-  <link>https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation</link>
-  <guid isPermaLink="false">urn:id:9215</guid>
-  <dc:creator>David Bather Woods</dc:creator>
-  <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Two people on a riverbank hugging on a tree stump, another person sits alone nearby with his head in his hands, with bridges in the background." /&gt;&lt;/p&gt;&lt;p&gt;At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by David Bather Woods&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-  </channel>
+</item></channel>
 </rss>
