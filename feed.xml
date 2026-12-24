@@ -5,7 +5,7 @@
     <description>Aeon is a magazine of ideas and culture. We publish in-depth essays from the world’s most incisive and ambitious thinkers, and a mix of original and curated videos — free to all.</description>
     <copyright>All rights reserved</copyright>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:01:00 GMT</lastBuildDate>
     <link>https://aeon.co</link>
     <atom:link href="https://aeon.co/feed.rss" rel="self" type="application/rss+xml" />
     <image>
@@ -14,6 +14,13 @@
       <link>https://aeon.co</link>
     </image>
     <item>
+  <title>What is a non-foolish risk?</title>
+  <link>https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk</link>
+  <guid isPermaLink="false">urn:id:9284</guid>
+  <dc:creator>Duncan Pritchard</dc:creator>
+  <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Illustration of a person juggling fireworks near a decorated Christmas tree, wearing a green top and red Santa hat." /&gt;&lt;/p&gt;&lt;p&gt;Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Duncan Pritchard&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
+</item><item>
   <title>Mapping our dynamic minds</title>
   <link>https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</link>
   <guid isPermaLink="false">urn:id:9291</guid>
@@ -83,12 +90,6 @@
   <dc:creator>Ambihai Akilan</dc:creator>
   <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
   <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&amp;quality=75&amp;format=auto" alt="A group of children and adults wading through rough sea waves, near a wooden boat with a flag under a cloudy sky." /&gt;&lt;/p&gt;&lt;p&gt;From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Ambihai Akilan&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item><item>
-  <title>When I vanished</title>
-  <link>https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind</link>
-  <guid isPermaLink="false">urn:id:9258</guid>
-  <dc:creator>Webb Wright</dc:creator>
-  <pubDate>Fri, 04 Dec 2026 11:00:00 GMT</pubDate>
-  <description>&lt;p&gt;&lt;img src="https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Grainy black and white photo of a person’s face obscured by horizontal light streaks." /&gt;&lt;/p&gt;&lt;p&gt;A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed&lt;/p&gt;&lt;p&gt;&lt;em&gt;- by Webb Wright&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"&gt;Read on Aeon&lt;/a&gt;&lt;/p&gt;</description>
-</item></channel>
+</item>
+  </channel>
 </rss>
